@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "Kablosuz Kulaklık", "price": 14599.99, "description": "Yuksek kaliteli ses ve uzun sarj omru.", "imageUrl": "assets/kulaklik.jpg"},
+  {"id": 2, "name": "Akıllı Saat", "price": 12499.00, "description": "Adim sayar, nabiz olcer ve su gecirmez.", "imageUrl": "assets/saat.jpg"},
+  {"id": 3, "name": "Spor Ayakkabı", "price": 2850.50, "description": "Kosu ve gunluk kullanim icin rahat ayakkabi.", "imageUrl": "assets/ayakkabi.jpg"},
+  {"id": 4, "name": "Sırt Çantası", "price": 2999.00, "description": "Laptop bolmeli, su gecirmez canta.", "imageUrl": "assets/canta.jpg"},
+  {"id": 5, "name": "Dizüstü Bilgisayar", "price": 84500.00, "description": "Hizli islemci ve genis ekranli bilgisayar.", "imageUrl": "assets/bilgisayar.jpg"},
+  {"id": 6, "name": "Akıllı Telefon", "price": 109000.00, "description": "Cift kamerali, uzun pil omurlu telefon.", "imageUrl": "assets/telefon.jpg"},
+  {"id": 7, "name": "Oyun Konsolu", "price": 50000.00, "description": "Yeni nesil eglence ve oyun konsolu.", "imageUrl": "assets/playstation.jpg"},
+  {"id": 8, "name": "Kışlık Mont", "price": 10350.00, "description": "Soguk gecirmeyen kalin kislik mont.", "imageUrl": "assets/mont.jpg"},
+  {"id": 9, "name": "Roman Kitabı", "price": 251.90, "description": "Cok satan surukleyici bir roman.", "imageUrl": "assets/kitap.jpg"},
+  {"id": 10, "name": "Oyuncu Klavyesi", "price": 1789.00, "description": "Isikli ve hizli tepki veren oyuncu klavyesi.", "imageUrl": "assets/klavye.jpg"}
+]
